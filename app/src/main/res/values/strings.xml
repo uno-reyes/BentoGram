@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">BentoGram</string>
+    <string name="widget_description">Track remaining calories, protein progress, and weekly streak.</string>
+</resources>
